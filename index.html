@@ -1,4 +1,273 @@
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yono New Games</title>
 
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial,sans-serif;
+    background:#fff;
+    color:#111;
+}
+
+header{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:10px;
+    border-bottom:4px solid #ddd;
+}
+
+.logo{
+    width:65px;
+    height:65px;
+    background:#006b3b;
+    border-radius:10px;
+    color:#fff;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    font-weight:bold;
+    font-size:10px;
+}
+
+.header-title{
+    font-size:20px;
+    font-weight:bold;
+}
+
+.menu{
+    font-size:30px;
+    color: green ;
+}
+
+nav{
+    display:flex;
+    justify-content:space-around;
+    padding:5px 2px;
+    border-bottom:2px solid #ddd;
+}
+
+nav a{
+    text-decoration:none;
+    color:#222;
+    font-size:20px;
+}
+
+.banner{
+    background:#df0000;color:white;
+    margin:2%;
+    padding:5px;
+    line-height:1.2;
+    font-size:12px;
+}
+
+.telegram{
+    display:block;
+    background:white;
+    color:#174d77;
+    text-align:center;
+    padding:5px;
+    margin-top:5px;
+    border:3px solid #174d77;
+    border-radius:5px;
+    font-size:5px;
+    font-weight:bold;
+    text-decoration:none;
+}
+
+.tabs{
+    display:flex;
+    gap:5px;
+    margin:5px 2%;
+}
+
+.tabs button{
+    width:50%;
+    padding:10px 10px;
+    background:#df0000;
+    border:none;
+    border-radius:2px;
+    color:white;
+    font-size:15px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.game-card{
+    margin:5px 2%;
+    padding:10px 10px;
+    min-height:2px;
+    border:2px solid #ddd;
+    border-radius:0 0 5px 5px;
+    box-shadow:0 8px 5px #df0000;
+    display:flex;
+    align-items:center;
+    gap:14px;
+}
+
+.game-logo{
+    width:75px;
+    height:75px;
+    flex-shrink:0;
+    border-radius:25px;
+    background:linear-gradient(100deg,#004c28,#008b80);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:#ffdf00;
+    font-size:25px;
+    font-weight:bold;
+    text-align:center;
+}
+
+.game-info{
+    flex:2;
+}
+
+.game-info h2{
+    font-size:20px;
+    margin-bottom:8px;
+}
+
+.bonus{
+    color:#c64d35;
+    line-height:1;
+    font-size:20px;
+}
+
+.withdraw{
+    color:green;
+    font-size:8px;
+    line-height:1;
+    margin-top:8px;
+}
+
+.download{
+    background:#df0000;
+    color:white;
+    border:0;
+    padding:10px 10px;
+    font-size:10px;
+    border-radius:2px;
+    cursor:pointer;
+}
+
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:25px;
+}
+
+@media(max-width:480px){
+    .header-title{
+        font-size:20px;
+    }
+
+    .logo{
+        width:65px;
+        height:65px;
+        font-size:10px;
+    }
+
+    nav a{
+        font-size:1px;
+    }
+
+    .game-card{
+        padding:2px 2px;
+        gap:2px;
+    }
+
+    .game-logo{
+        width:65px;
+        height:65px;
+        font-size:16px;
+    }
+
+    .game-info h5{
+        font-size:10px;
+    }
+
+    .bonus,.withdraw{
+        font-size:15px;
+    }
+
+    .download{
+        font-size:15px;
+        padding:5px 5px;
+    }
+}
+.game-card img{
+    width:50px;
+    height:50px;
+    
+</style>
+</head>
+
+<body><tag>
+    <!--Tab to edit-->
+</tag>
+
+<header>
+    <div> 
+       <img src="https://i.ibb.co/s9WPWkJW/file-000000004fe8821185b293bb34d6483a.png" 
+       style="width:65px;height:65px">
+    </div>
+
+    <div class="header-title">
+         New Yono Games.
+    </div>
+
+    <div class="menu">☰</div>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact Us</a>
+    <a href="#disclaimer">Disclaimer</a>
+</nav>
+
+<section class="banner" id="home">
+
+    <p>
+        Welcome to Yono New Games.
+        Explore exciting free arcade games,
+        yono, casual games and entertainment.
+        Discover new games and enjoy playing
+        your favourite free games every day.
+    </p>
+
+    <a href="#games" class="telegram"< 
+  ✈ Join 
+    </a>
+
+</section>
+
+<div class="tabs">
+    <button onclick="showGames('new')">
+        New Games
+    </button>
+    
+    
+    <button onclick="showGames('other')">
+        Other games
+    </button>
+</div>
+
+<main id="games">
+
+
+    
 
 
 
